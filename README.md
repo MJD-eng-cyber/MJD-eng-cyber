@@ -44,9 +44,6 @@ graph LR
 | **Monitor** | Detection, alerting, response automation | Wazuh · MISP · TheHive · Shuffle |
 
 ---
-
-## 🚀 Featured Work
-
 ## 🚀 Featured Work
 
 | Project | Description | Focus |
