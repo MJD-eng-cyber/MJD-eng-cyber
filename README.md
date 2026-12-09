@@ -35,14 +35,13 @@ graph LR
     classDef risk fill:#92400E,stroke:#FCD34D,color:#ffffff
     classDef def fill:#065F46,stroke:#6EE7B7,color:#ffffff
 ```
-| Phase | What I do | Frameworks |
+| Phase | What I do | Frameworks|
 |---|---|---|
 | **Assess** | Asset mapping, gap analysis, audit | ISO/IEC 27001:2022 · EBIOS RM |
-| **Test** | Infrastructure & web application pentesting | PTES · NIST SP 800-115 · OWASP Top 10 |
-| **Analyse** | Risk scoring, prioritisation | ISO/IEC 27005 |
+| **Test** | Infrastructure & web application pentesting | PTES · NIST SP 800-115 . OWASP Top 10 |
+| **Analyse** | Risk scoring, prioritisation | ISO/IEC 27005 · EBIOS RM |
 | **Govern** | Policies, ISMS roadmap, recommendations | ISO/IEC 27001 |
-| **Monitor** | Detection, alerting, response automation | Wazuh · MISP · TheHive · Shuffle |
-
+| **Monitor** | Detection, alerting, response automation | ISO/IEC 27001 |
 ---
 ## 🚀 Featured Work
 
