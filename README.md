@@ -21,15 +21,19 @@ My work sits at the intersection of **technical depth** (infrastructure and web 
 > *"A vulnerability only matters once it is tied to a risk, an owner and a decision."*
 
 ---
-
 ## 🧭 How I Work
 ```mermaid
 graph LR
-    A[Scope and Assess] --> B[Test and Exploit]
-    B --> C[Analyse Risk]
-    C --> D[Govern and Remediate]
-    D --> E[Monitor and Improve]
-    E --> A
+    A[Scope and Assess]:::gov --> B[Test and Exploit]:::off
+    B --> C[Analyse Risk]:::risk
+    C --> D[Govern and Remediate]:::gov
+    D --> E[Monitor and Improve]:::def
+    E -.->|continuous improvement| A
+
+    classDef gov fill:#1E3A8A,stroke:#93C5FD,color:#ffffff
+    classDef off fill:#7F1D1D,stroke:#FCA5A5,color:#ffffff
+    classDef risk fill:#92400E,stroke:#FCD34D,color:#ffffff
+    classDef def fill:#065F46,stroke:#6EE7B7,color:#ffffff
 ```
 | Phase | What I do | Frameworks |
 |---|---|---|
