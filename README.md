@@ -14,7 +14,7 @@
 
 ## 👩‍💻 About
 
-Cybersecurity engineer (M.Sc. in Computer Engineering & Systems Security, Faculty of Sciences,Mohammed V University, Rabat) with a **purple-team mindset**: I attack systems to understand their weaknesses, then translate findings into **risk-based governance** that organizations can actually act on.
+Cybersecurity engineer (M.Sc. in Computer Engineering & Systems Security, Mohammed V University, Rabat) with a **purple-team mindset**: I attack systems to understand their weaknesses, then translate findings into **risk-based governance** that organizations can actually act on.
 
 My work sits at the intersection of **technical depth** (infrastructure and web pentesting) and **strategic structure** (ISO/IEC 27001 ISMS, risk assessment, security roadmaps).
 
