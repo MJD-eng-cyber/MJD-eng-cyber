@@ -1,65 +1,162 @@
-<h1>Hello Fellow Developers! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
+<h1 align="center">Marwa Jaida · Cybersecurity Engineer</h1>
+
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=640&lines=Governance+%C2%B7+Risk+%C2%B7+Compliance;Penetration+Testing+%26+Security+Auditing;ISO%2FIEC+27001+%C2%B7+Security+by+Design" alt="Typing SVG" />
 </p>
-<div size="20px"> Hi! My name is Marwa Jaida. Thank you for taking the time to view my GitHub Profile 😊
-</div>
 
-<img   width="55%" align="right" alt="Github" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXhicHhjajZsMXBodmYxdGV2c2UwMG1wbWR0cW9oNTJ2aHQ3bzRuZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NRa7dRkMlVZRE5HUU4/giphy.gif" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/jaidamarwa/"><img src="https://img.shields.io/badge/LinkedIn-Marwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://mjd-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-mjd--portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=2DD4BF"/></a>
+  <img src="https://img.shields.io/badge/Based_in-Morocco-C1272D?style=for-the-badge"/>
+</p>
 
-<br />
-<br />
+---
 
-As a first-year Master's student in Computer Engineering and System Security at the Faculty of Sciences in Rabat, Morocco, I am passionate about web development and cybersecurity. I enjoy creating and designing webpages using HTML, CSS, JavaScript, and PHP, and I am exploring advanced frameworks like SpringBoot. My studies also allow me to delve deeper into system security and cutting-edge programming concepts.I thrive on solving complex problems and finding innovative solutions. Coding is not just a career path for me—it's a journey of continuous learning and creation.
-<h2>About Me<img src="https://media0.giphy.com/media/KDDpcKigbfFpnejZs6/giphy.gif?cid=ecf05e47oy6f4zjs8g1qoiystc56cu7r9tb8a1fe76e05oty&rid=giphy.gif" width="100px"><br/><br/></h2>
+## 👩‍💻 About
 
-- 🔭 I’m currently working on **developing secure and scalable web applications**
+Cybersecurity engineer (M.Sc. in Computer Engineering & Systems Security, Faculty of Sciences,Mohammed V University, Rabat) with a **purple-team mindset**: I attack systems to understand their weaknesses, then translate findings into **risk-based governance** that organizations can actually act on.
 
-- 🌱 I’m currently learning **advanced concepts in cybersecurity**
+My work sits at the intersection of **technical depth** (infrastructure and web pentesting) and **strategic structure** (ISO/IEC 27001 ISMS, risk assessment, security roadmaps).
 
-- 💬 Ask me about **PHP, SpringBoot, JavaScript, and cybersecurity best practices.**
+> *"A vulnerability only matters once it is tied to a risk, an owner and a decision."*
 
-- 📫 How to reach me **jaidamarwa01@gmail.com**
+---
 
-- ⚡ Fun fact **A captivating aspect of my identity is my passion for sports and adventure. Whether it's hiking, cooking, or coding, I approach life with curiosity and energy!**
+## 🧭 How I Work
+```mermaid
+graph LR
+    A[Scope and Assess] --> B[Test and Exploit]
+    B --> C[Analyse Risk]
+    C --> D[Govern and Remediate]
+    D --> E[Monitor and Improve]
+    E --> A
+```
+| Phase | What I do | Frameworks |
+|---|---|---|
+| **Assess** | Asset mapping, gap analysis, audit | ISO/IEC 27001:2022 · EBIOS RM |
+| **Test** | Infrastructure & web application pentesting | PTES · NIST SP 800-115 · OWASP Top 10 |
+| **Analyse** | Risk scoring, prioritisation | ISO/IEC 27005 |
+| **Govern** | Policies, ISMS roadmap, recommendations | ISO/IEC 27001 |
+| **Monitor** | Detection, alerting, response automation | Wazuh · MISP · TheHive · Shuffle |
 
+---
 
-<h2>Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px"></h2>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+## 🚀 Featured Work
 
+| Project | Description | Focus |
+|---|---|---|
+| **SecureLoop** *(Master's thesis, ObysTech Solutions)* | End-to-end security engagement: ISMS audit, penetration testing and an intelligent SOC. Delivered a security policy and a 4-phase quarterly ISMS implementation roadmap. | GRC · Pentest · SOC |
+| **RiskLens** | Web platform combining pentest findings with risk assessment, tested in a home lab (Parrot OS, Metasploitable 2, Juice Shop). | Pentest · GRC |
+| **Mini-SOC** | Automated detection-to-response pipeline: Wazuh → Shuffle → MISP → TheHive. | SOC · SOAR |
 
-<h2>Connect with me <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="100px"></h2>
-<a href='https://www.linkedin.com/in/marwa-jaida-832206292?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app'> <img width='32px' align='center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/></a> 
-<a href='https://www.github.com/MJD-eng-cyber'> <img width='32px' align='center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/></a>
-<a href="https://dev.to/https://dev.to/jaida_marwa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="https://dev.to/jaida_marwa" height="30" width="40" /></a>
+<!-- Add direct repository links, e.g. [SecureLoop](https://github.com/MJD-eng-cyber/secureloop) -->
 
-<br>
-<br>
-<br>
+---
 
-<div>
-  <h2>Stats📈</h2>
+## 🛠️ Toolbox
 
-  <p align="center">
+**Governance & Frameworks**
+![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001:2022-1E3A8A?style=flat-square)
+![ISO 27005](https://img.shields.io/badge/ISO%2FIEC_27005-1E3A8A?style=flat-square)
+![EBIOS](https://img.shields.io/badge/EBIOS_RM-1E3A8A?style=flat-square)
+![NIST](https://img.shields.io/badge/NIST_SP_800--115-1E3A8A?style=flat-square)
+![PTES](https://img.shields.io/badge/PTES-1E3A8A?style=flat-square)
+![OWASP](https://img.shields.io/badge/OWASP-1E3A8A?style=flat-square)
 
-| ![MJD-eng-cyber's GitHub stats](https://github-readme-stats.vercel.app/api?username=MJD-eng-cyber&show_icons=true&theme=tokyonight) | ![MJD-eng-cyber's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MJD-eng-cyber&theme=tokyonight) |
-| --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MJD-eng-cyber&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=MJD-eng-cyber&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MJD-eng-cyber&theme=tokyonight-frame=false&no-bg=true&margin-w=4)
+**Offensive Security**
+![Nmap](https://img.shields.io/badge/Nmap-7F1D1D?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-7F1D1D?style=flat-square)
+![Metasploit](https://img.shields.io/badge/Metasploit-7F1D1D?style=flat-square)
+![ZAP](https://img.shields.io/badge/OWASP_ZAP-7F1D1D?style=flat-square)
+![Gobuster](https://img.shields.io/badge/Gobuster-7F1D1D?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-7F1D1D?style=flat-square)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**Defensive Security**
+![Wazuh](https://img.shields.io/badge/Wazuh-065F46?style=flat-square)
+![TheHive](https://img.shields.io/badge/TheHive-065F46?style=flat-square)
+![MISP](https://img.shields.io/badge/MISP-065F46?style=flat-square)
+![Shuffle](https://img.shields.io/badge/Shuffle-065F46?style=flat-square)
+![Suricata](https://img.shields.io/badge/Suricata-065F46?style=flat-square)
+![ELK](https://img.shields.io/badge/ELK_Stack-065F46?style=flat-square)
+![Sysmon](https://img.shields.io/badge/Sysmon-065F46?style=flat-square)
 
- </p>
-</div>
+**Systems & Code**
+![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows_/_AD-111827?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-111827?style=flat-square)
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-111827?style=flat-square)
+![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MJD-eng-cyber/MJD-eng-cyber/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MJD-eng-cybe/MJD-eng-cyber/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/MJD-eng-cyber/MJD-eng-cyber/output/github-snake.svg" />
-</picture>
+---
 
+## 💻 Web Development (pentest-oriented)
 
-<br>
+Knowing how web applications are built makes me better at testing them.
 
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
+</p>
 
+---
+
+## 🏅 Certifications
+
+- ✅ **ISO/IEC 27001:2022** Information Security Associate
+- ✅ **(ISC)²** Certified in Cybersecurity (CC)
+- ✅ **Palo Alto Networks** Cybersecurity Practitioner
+- ✅ **Cisco** Ethical Hacker
+
+---
+
+## 🎓 Education
+
+- **M.Sc. Computer Engineering & Systems Security (2I2S)**, Mohammed V University, Faculty of Sciences, Rabat · 2024 – 2026
+- **B.Sc. Information Systems & Digital Transformation (SITD)**, FST Settat · 2023 – 2024
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MJD-eng-cyber&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MJD-eng-cyber&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MJD-eng-cyber&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🔭 Currently
+
+- 🔐 Building portfolio projects that bridge **pentest findings and risk management**
+- 📚 Deepening my knowledge of offensive security and ISO/IEC 27001 implementation
+- 🤝 Open to **cybersecurity roles** (GRC / audit / pentest) and **research collaborations**
+
+---
+
+## 🌱 Beyond Security
+
+Sport, hiking, cooking and coding: I approach all of them with the same curiosity and energy.
+
+---
+
+## 📫 Contact
+
+<p align="left">
+  <a href="mailto:jaidamarwa01@gmail.com"><img src="https://img.shields.io/badge/Email-jaidamarwa01@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/jaidamarwa/"><img src="https://img.shields.io/badge/LinkedIn-Marwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://dev.to/jaida_marwa"><img src="https://img.shields.io/badge/dev.to-jaida__marwa-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
+</p>
+
+<p align="center"><i>Curiosity, continuous learning, and security by design. 🔐</i></p>
