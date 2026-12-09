@@ -47,13 +47,15 @@ graph LR
 
 ## 🚀 Featured Work
 
+## 🚀 Featured Work
+
 | Project | Description | Focus |
 |---|---|---|
 | **SecureLoop** *(Master's thesis, ObysTech Solutions)* | End-to-end security engagement: ISMS audit, penetration testing and an intelligent SOC. Delivered a security policy and a 4-phase quarterly ISMS implementation roadmap. | GRC · Pentest · SOC |
-| **RiskLens** | Web platform combining pentest findings with risk assessment, tested in a home lab (Parrot OS, Metasploitable 2, Juice Shop). | Pentest · GRC |
+| **CyberScope** *(in progress)* | Penetration test of Metasploitable 2 and OWASP Juice Shop from a Parrot OS attacker machine, followed by a risk analysis that turns findings into prioritised risks and recommendations. A web platform to centralise results is planned. | Pentest · Risk Analysis |
 | **Mini-SOC** | Automated detection-to-response pipeline: Wazuh → Shuffle → MISP → TheHive. | SOC · SOAR |
 
-<!-- Add direct repository links, e.g. [SecureLoop](https://github.com/MJD-eng-cyber/secureloop) -->
+<!-- Add direct repository links, e.g. [CyberScope](https://github.com/MJD-eng-cyber/cyberscope) -->
 
 ---
 
