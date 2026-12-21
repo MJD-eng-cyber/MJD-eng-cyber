@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jaidamarwa/"><img src="https://img.shields.io/badge/LinkedIn-Marwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://mjd-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-mjd--portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=2DD4BF"/></a>
+ <!-- <a href="https://mjd-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-mjd--portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=2DD4BF"/></a>-->
   <img src="https://img.shields.io/badge/Based_in-Morocco-C1272D?style=for-the-badge"/>
 </p>
 
